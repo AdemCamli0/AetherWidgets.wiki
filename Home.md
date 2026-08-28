@@ -2,7 +2,7 @@
 
 **Modern, lightweight, customizable desktop widgets for Windows.**
 
-AetherWidgets puts a set of always-available widgets on your desktop — a clock, weather, system monitor, calendar, sticky notes, pomodoro timer, crypto tracker, and a virtual baby — without getting in your way. Widgets sit on the desktop layer (behind your icons, above the wallpaper), survive **Win+D / Show desktop**, and never block your desktop.
+AetherWidgets puts a set of always-available widgets on your desktop — a clock, weather, system monitor, calendar, sticky notes, pomodoro timer, crypto tracker, and a virtual baby — without getting in your way. Widgets sit on the desktop layer (behind your icons, above the wallpaper) and never block your desktop. Pinning a widget keeps it visible even through **Win+D / Show desktop**.
 
 Built with [Tauri 2](https://tauri.app), [React 19](https://react.dev), [TypeScript](https://www.typescriptlang.org) and [Tailwind CSS 4](https://tailwindcss.com).
 

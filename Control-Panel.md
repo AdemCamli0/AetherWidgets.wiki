@@ -24,7 +24,7 @@ The tray icon gives you quick access:
 
 ## Desktop behavior
 
-Widgets sit on the **desktop layer** — behind your desktop icons, above the wallpaper — and survive **Win+D / Show desktop**. They never block your desktop.
+Widgets sit on the **desktop layer** — behind your desktop icons, above the wallpaper — and never block your desktop. Pinning a widget keeps it visible even through **Win+D / Show desktop**.
 
 ---
 
